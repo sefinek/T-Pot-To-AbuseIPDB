@@ -26,7 +26,7 @@
   "dependencies": {
     "@logdna/tail-file": "^5.0.3",
     "axios": "^1.22.0",
-    "cron": "^4.4.2",
+    "cron": "^5.0.1",
     "csv-parse": "^7.0.3",
     "csv-stringify": "^6.9.0",
     "form-data": "^4.0.7",
@@ -40,6 +40,6 @@
     "globals": "^17.15.0"
   },
   "engines": {
-    "node": ">=20.19.0"
+    "node": ">=22.13.0"
   }
 }
